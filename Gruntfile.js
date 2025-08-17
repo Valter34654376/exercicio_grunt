@@ -10,7 +10,7 @@ module.exports = function(grunt) {
           'css/style.css': 'less/style.less'
         }
       }
-    },
+    },   
 
    
     uglify: {
